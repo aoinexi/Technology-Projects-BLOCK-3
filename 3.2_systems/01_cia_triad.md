@@ -40,8 +40,9 @@ It denies access to group members and others, while only the owner having access
     sha256sum secrets.txt
     ```
     _What does "hash" do?
-
+Map data of any size into fixed size values.
 1. Save the output.
+0ca1d5847fb9cbdc751ef9b928953c6d64656e0a8152c137bdf9dadb927587f7
 
 1. Modify the file.
     ```bash
@@ -53,8 +54,9 @@ It denies access to group members and others, while only the owner having access
 
 ** Questions**
 - Did the hash change?
+Yes the hash has changed
 - Why do security systems use hashing?
-
+To secure sensitive data if it is a cryptographic hash function, and to access data quickly and effectiently.
 
 # Part 3 – Availability
 
@@ -70,8 +72,9 @@ It denies access to group members and others, while only the owner having access
 
 **Questions**
 - Why is system uptime important?
+So the system can be accessed at anytime from any user, the longer the uptime the larger the chance of system failure.
 - What happens if a system is unavailable?
-
+Processes that are done by the system stop and loses it's utility in any use case.
 ## Deliverables
 Include:
 - Screenshot of file permissions
@@ -79,3 +82,4 @@ Include:
 - Answers to questions
 - Reflection
     >Explain how this activity demonstrated the CIA triad.
+Activity demonstrated how to make files confidential, and integrity is demonstrated by encrypting the secret.txt with hashes whilst being complete, and also accessible by the owner of the file.
