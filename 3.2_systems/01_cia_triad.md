@@ -29,7 +29,9 @@ Understand the **Confidentiality, Integrity and Availability (CIA)** principles 
 
 **Questions**
 - Who can read this file?
+Only the owner can read and write the file
 - How does file permission protect confidentiality?
+It denies access to group members and others, while only the owner having access to it
 
 ## Part 2 – Integrity
 
